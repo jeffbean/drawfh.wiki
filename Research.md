@@ -27,13 +27,13 @@ Google back in the day did this by having the WebSocket server on managed comput
 
 This would also mean that our application code would need to include the notion of what server or URL to return for a game. This does not seem ideal for the use case.
 
-### database
+## database
 Another approach is to share state in a data store other than memory. This seems like the right approach. Some thoughts around this are mostly that of performance and cost. In the case of the game, the tolerance of latency is low, I think since part of the game is guessing before others. Timing is a part of the game on if a write to the message board takes > 200ms does that affect the experience?
 
 ### SQL
 Here we can start with SQL relatively easily and performance can come with the need. More data is needed to spike this one out, but this seems to be the all-round answer thus far. 
 
-#### nosql?
+### nosql?
 The general idea is that NoSQL scales well in certain ways. For our little app here, we want to remain simple and functional. 
 
 AWS DynamoDB has some examples of a realtime chat application using DynamoDB https://github.com/aws-samples/simple-websockets-chat-app
