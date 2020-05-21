@@ -27,6 +27,8 @@ Google back in the day did this by having the WebSocket server on managed comput
 
 This would also mean that our application code would need to include the notion of what server or URL to return for a game. This does not seem ideal for the use case.
 
+
+
 ## database
 Another approach is to share state in a data store other than memory. This seems like the right approach. Some thoughts around this are mostly that of performance and cost. In the case of the game, the tolerance of latency is low, I think since part of the game is guessing before others. Timing is a part of the game on if a write to the message board takes > 200ms does that affect the experience?
 
@@ -42,3 +44,9 @@ Discord is not similar but found this to be a good read. https://blog.discord.co
 
 This seems like a promising route to go, but as I'm not experienced in the area, I need to gain more practical experience to make this a reality. Also, the scale will probably not be an issue.
 
+## webrtc
+An interesting notion would be to do everything using Peer-2-Peer communication channels, skipping the need to have a central server doing the shared state, but instead have the players all interconnect. 
+
+https://blog.logrocket.com/get-a-basic-chat-application-working-with-webrtc/
+
+This seems interesting but presents a new set of challenges around failure modes and limits of number of participants. 
