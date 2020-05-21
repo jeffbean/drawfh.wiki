@@ -1,6 +1,7 @@
 The research part of the wiki. this can be any notes of any kind for the project.
 
-
+## price 
+A common point in the following research is the price is always a factor. Redis for now seems like a perfect option, but is relatively expensive. 
 
 ## shared state
 Roughly outline the core requirements of the shared state of the system. This is the notion that clients may not be connected to the same instance that is handling the game. We will use some form of shared state to communicate these core pieces of data. 
