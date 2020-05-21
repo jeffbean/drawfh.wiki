@@ -22,6 +22,13 @@ In most cloud provided systems, this is not something that is done.
 
 So we can solve this in several ways, but here are some notes on the subject.
 
+### redis 
+Socket.io seems to be a popular websocket connection framework that comes with a Redis shared adaptor. This seems like a nice idea where Redis is a broker between instances. 
+
+https://github.com/socketio/socket.io-redis
+
+This also comes with a giant AWS Fargate [blog post](https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-socket-io-redis-and-aws-fargate-4ed63fb1b681) that can help us get quite far. 
+
 ### dedicated WebSocket server/router
 Google back in the day did this by having the WebSocket server on managed compute servers https://cloud.google.com/solutions/real-time-gaming-with-node-js-websocket#using_compute_engine_for_websocket_server. This seems to be OK but I would like to avoid managing instances to ensure cost is fully flexible. 
 
